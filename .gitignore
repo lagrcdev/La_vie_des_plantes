@@ -1,0 +1,6 @@
+wp-admin/
+wp-includes/
+wp-content/cache/
+wp-content/upgrade/
+*.log
+wp-config.php
