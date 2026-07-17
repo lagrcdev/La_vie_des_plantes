@@ -1,6 +1,6 @@
 # La vie des plantes 
 
-Site vitrine e-commerce réalisé avec WordPress, WooCommerce et Elementor
+Site vitrine e-commerce réalisé avec WordPress, WooCommerce et Elementor.
 
 ## Présentation
 
@@ -34,4 +34,16 @@ La vie des plantes est une entreprise fictive qui vend des kits de plantes à fa
 
 ## Captures d'écran
 
-Voir le dossier [`/screenshots`](./screenshots) pour les captures d'écran de chaque page du site.
+Voir le dossier [`/screens`](./screens) pour les captures d'écran de chaque page du site.
+
+## Base de données
+
+L'export de la base de données se trouve dans le dossier [`/database`](./database) (fichier `.sql`).
+
+### Comment importer le projet
+
+1. Copier tout le contenu du projet dans le dossier `htdocs` de XAMPP (ex : `C:\xampp\htdocs\la_vie_des_plantes`)
+2. Créer une base de données nommée `la_vie_des_plantes` dans phpMyAdmin
+3. Importer le fichier `database/la_vie_des_plantes.sql` dans cette base via l'onglet "Importer" de phpMyAdmin
+4. Créer un fichier `wp-config.php` à partir de `wp-config-sample.php` en renseignant les identifiants de la base de données locale (nom de la base : `la_vie_des_plantes`, utilisateur : `root`, mot de passe : vide par défaut sous XAMPP)
+5. Lancer Apache et MySQL depuis XAMPP, puis accéder au site via `http://localhost/la_vie_des_plantes`
